@@ -1,0 +1,343 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService\\OTPService.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Application\\OTPService.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Application\\OTPService.Application.csproj",
+        "projectName": "OTPService.Application",
+        "projectPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Application\\OTPService.Application.csproj",
+        "packagesPath": "C:\\Users\\vectus\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\vectus\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Domain\\OTPService.Domain.csproj": {
+                "projectPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Domain\\OTPService.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[10.0.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Domain\\OTPService.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Domain\\OTPService.Domain.csproj",
+        "projectName": "OTPService.Domain",
+        "projectPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Domain\\OTPService.Domain.csproj",
+        "packagesPath": "C:\\Users\\vectus\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\vectus\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Infrastructure\\OTPService.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Infrastructure\\OTPService.Infrastructure.csproj",
+        "projectName": "OTPService.Infrastructure",
+        "projectPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Infrastructure\\OTPService.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\vectus\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\vectus\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Application\\OTPService.Application.csproj": {
+                "projectPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Application\\OTPService.Application.csproj"
+              },
+              "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Domain\\OTPService.Domain.csproj": {
+                "projectPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Domain\\OTPService.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.Extensions.Caching.Memory": {
+              "target": "Package",
+              "version": "[10.0.5, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.5, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.5, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[10.0.5, )"
+            },
+            "Microsoft.Extensions.Options.ConfigurationExtensions": {
+              "target": "Package",
+              "version": "[10.0.5, )"
+            },
+            "Microsoft.Extensions.Options.DataAnnotations": {
+              "target": "Package",
+              "version": "[10.0.5, )"
+            },
+            "Vonage": {
+              "target": "Package",
+              "version": "[8.28.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService\\OTPService.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService\\OTPService.csproj",
+        "projectName": "OTPService",
+        "projectPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService\\OTPService.csproj",
+        "packagesPath": "C:\\Users\\vectus\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\vectus\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Application\\OTPService.Application.csproj": {
+                "projectPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Application\\OTPService.Application.csproj"
+              },
+              "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Infrastructure\\OTPService.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Infrastructure\\OTPService.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.13, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Swashbuckle.AspNetCore.SwaggerGen": {
+              "target": "Package",
+              "version": "[9.0.6, )"
+            },
+            "Swashbuckle.AspNetCore.SwaggerUI": {
+              "target": "Package",
+              "version": "[9.0.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

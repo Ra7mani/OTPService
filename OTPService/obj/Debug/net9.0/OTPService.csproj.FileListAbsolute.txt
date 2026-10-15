@@ -1,0 +1,96 @@
+C:\Users\vectus\source\repos\OTPService\OTPService\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\vectus\source\repos\OTPService\OTPService\bin\Debug\net9.0\appsettings.json
+C:\Users\vectus\source\repos\OTPService\OTPService\bin\Debug\net9.0\OTPService.staticwebassets.endpoints.json
+C:\Users\vectus\source\repos\OTPService\OTPService\bin\Debug\net9.0\OTPService.exe
+C:\Users\vectus\source\repos\OTPService\OTPService\bin\Debug\net9.0\OTPService.deps.json
+C:\Users\vectus\source\repos\OTPService\OTPService\bin\Debug\net9.0\OTPService.runtimeconfig.json
+C:\Users\vectus\source\repos\OTPService\OTPService\bin\Debug\net9.0\OTPService.dll
+C:\Users\vectus\source\repos\OTPService\OTPService\bin\Debug\net9.0\OTPService.pdb
+C:\Users\vectus\source\repos\OTPService\OTPService\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\vectus\source\repos\OTPService\OTPService\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\OTPService.csproj.AssemblyReference.cache
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\OTPService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\OTPService.AssemblyInfoInputs.cache
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\OTPService.AssemblyInfo.cs
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\OTPService.csproj.CoreCompileInputs.cache
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\OTPService.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\OTPService.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\scopedcss\bundle\OTPService.styles.css
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\OTPService.csproj.Up2Date
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\OTPService.dll
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\refint\OTPService.dll
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\OTPService.pdb
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\OTPService.genruntimeconfig.cache
+C:\Users\vectus\source\repos\OTPService\OTPService\obj\Debug\net9.0\ref\OTPService.dll
+C:\Users\vectus\source\repos\OTPService\OTPService\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\vectus\source\repos\OTPService\OTPService\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\appsettings.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\OTPService.staticwebassets.endpoints.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\OTPService.exe
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\OTPService.deps.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\OTPService.runtimeconfig.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\OTPService.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\OTPService.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\OTPService.csproj.AssemblyReference.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\OTPService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\OTPService.AssemblyInfoInputs.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\OTPService.AssemblyInfo.cs
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\OTPService.csproj.CoreCompileInputs.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\OTPService.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\OTPService.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\scopedcss\bundle\OTPService.styles.css
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\OTPService.csproj.Up2Date
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\OTPService.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\refint\OTPService.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\OTPService.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\OTPService.genruntimeconfig.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\obj\Debug\net9.0\ref\OTPService.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Microsoft.Extensions.Options.DataAnnotations.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\OTPService.Application.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\OTPService.Domain.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\OTPService.Infrastructure.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\OTPService.Application.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\OTPService.Infrastructure.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\OTPService.Domain.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Enums.NET.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\jose-jwt.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\StandardSocketsHttpHandler.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\TestableIO.System.IO.Abstractions.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\TestableIO.System.IO.Abstractions.Wrappers.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Testably.Abstractions.FileSystem.Interface.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService\bin\Debug\net9.0\Vonage.dll

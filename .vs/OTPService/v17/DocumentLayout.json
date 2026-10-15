@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4DD05C9F-964B-4675-9B8D-129E0C18991E}|OTPService\\OTPService.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\otpservice\\otpservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DD05C9F-964B-4675-9B8D-129E0C18991E}|OTPService\\OTPService.csproj|solutionrelative:otpservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DD05C9F-964B-4675-9B8D-129E0C18991E}|OTPService\\OTPService.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\otpservice\\otpservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4DD05C9F-964B-4675-9B8D-129E0C18991E}|OTPService\\OTPService.csproj|solutionrelative:otpservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DD05C9F-964B-4675-9B8D-129E0C18991E}|OTPService\\OTPService.csproj|c:\\users\\vectus\\desktop\\3eme cycle\\s2\\.net\\otpservice\\otpservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4DD05C9F-964B-4675-9B8D-129E0C18991E}|OTPService\\OTPService.csproj|solutionrelative:otpservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "OTPService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "OTPService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-12T18:09:34.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService\\appsettings.json",
+              "RelativeDocumentMoniker": "OTPService\\appsettings.json",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService\\appsettings.json",
+              "RelativeToolTip": "OTPService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-07T12:16:58.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService\\Program.cs",
+              "RelativeDocumentMoniker": "OTPService\\Program.cs",
+              "ToolTip": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService\\Program.cs",
+              "RelativeToolTip": "OTPService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:42:25.607Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

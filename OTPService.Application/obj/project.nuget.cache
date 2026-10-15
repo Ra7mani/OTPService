@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "3caxZq2IE4Q=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\vectus\\Desktop\\3eme Cycle\\S2\\.Net\\OTPService\\OTPService.Application\\OTPService.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vectus\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.5\\microsoft.extensions.dependencyinjection.abstractions.10.0.5.nupkg.sha512",
+    "C:\\Users\\vectus\\.nuget\\packages\\microsoft.extensions.options\\10.0.5\\microsoft.extensions.options.10.0.5.nupkg.sha512",
+    "C:\\Users\\vectus\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.5\\microsoft.extensions.primitives.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

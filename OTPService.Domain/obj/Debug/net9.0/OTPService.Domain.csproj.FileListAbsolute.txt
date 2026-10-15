@@ -1,0 +1,11 @@
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService.Domain\bin\Debug\net9.0\OTPService.Domain.deps.json
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService.Domain\bin\Debug\net9.0\OTPService.Domain.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService.Domain\bin\Debug\net9.0\OTPService.Domain.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService.Domain\obj\Debug\net9.0\OTPService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService.Domain\obj\Debug\net9.0\OTPService.Domain.AssemblyInfoInputs.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService.Domain\obj\Debug\net9.0\OTPService.Domain.AssemblyInfo.cs
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService.Domain\obj\Debug\net9.0\OTPService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService.Domain\obj\Debug\net9.0\OTPService.Domain.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService.Domain\obj\Debug\net9.0\refint\OTPService.Domain.dll
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService.Domain\obj\Debug\net9.0\OTPService.Domain.pdb
+C:\Users\vectus\Desktop\3eme Cycle\S2\.Net\OTPService\OTPService.Domain\obj\Debug\net9.0\ref\OTPService.Domain.dll
